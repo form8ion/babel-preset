@@ -28,6 +28,6 @@ jobs:
   release:
     needs:
       - verify
-    uses: form8ion/.github/.github/workflows/release-package.yml@bcdb7ccfcef5e92152d916467a3f10c88d7c4a88 # master
+    uses: form8ion/.github/.github/workflows/release-package.yml@493809468ec54018a533408cb104ba869267774f # master
     secrets:
       NPM_TOKEN: ${{ secrets.NPM_PUBLISH_TOKEN }}
